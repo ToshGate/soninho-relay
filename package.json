@@ -1,0 +1,9 @@
+{
+  "name": "soninho-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev", "test": "node test/relay.test.mjs" },
+  "devDependencies": { "wrangler": "^4.177.0", "ws": "^8.18.0" },
+  "cloudflare": { "bindings": { "ACCESS_KEY": { "description": "Inventa uma chave com 12 ou mais caracteres. É a mesma que escreves na app Soninho." } } }
+}
